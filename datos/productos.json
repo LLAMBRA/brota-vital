@@ -1,0 +1,395 @@
+[
+  {
+    "id": "melena-de-leon",
+    "nombre": "Melena de León",
+    "categoria": "polvos",
+    "imagen": "imagenes/productos/polvos/melena-de-leon.webp",
+    "presentacion": "450 g · Capuchino",
+    "descripcion": "Mezcla en polvo con melena de león, shiitake y ganoderma.",
+    "visible": true,
+    "variantes": [
+      {
+        "id": "normal",
+        "nombre": "450 g · Capuchino",
+        "precio": 79900,
+        "precioProvisional": true
+      }
+    ]
+  },
+  {
+    "id": "resveratrol-polvo",
+    "nombre": "Resveratrol en polvo",
+    "categoria": "polvos",
+    "imagen": "imagenes/productos/polvos/resveratrol-polvo.webp",
+    "presentacion": "450 g · Uva",
+    "descripcion": "Mezcla con colágeno hidrolizado, polvo de uva, elastina, vitaminas C y E y biotina.",
+    "visible": true,
+    "variantes": [
+      {
+        "id": "normal",
+        "nombre": "450 g · Uva",
+        "precio": null
+      }
+    ]
+  },
+  {
+    "id": "resveratrol-gomitas",
+    "nombre": "Resveratrol en gomitas",
+    "categoria": "gomitas",
+    "imagen": "imagenes/productos/gomitas/resveratrol-gomitas.webp",
+    "presentacion": "60 unidades · Uva",
+    "descripcion": "Gomas masticables con colágeno hidrolizado, magnesio, omega 3 y biotina.",
+    "visible": true,
+    "variantes": [
+      {
+        "id": "normal",
+        "nombre": "60 unidades · Uva",
+        "precio": null
+      }
+    ]
+  },
+  {
+    "id": "citrato-potasio",
+    "nombre": "Citrato de Potasio XK-18",
+    "categoria": "polvos",
+    "imagen": "imagenes/productos/polvos/citrato-potasio.webp",
+    "presentacion": "450 g · Uva",
+    "descripcion": "Alimento en polvo con polvo de piña, lecitina de soya y vitamina C. Contiene leche y soya.",
+    "visible": true,
+    "variantes": [
+      {
+        "id": "normal",
+        "nombre": "450 g · Uva",
+        "precio": null
+      }
+    ]
+  },
+  {
+    "id": "citrato-magnesio",
+    "nombre": "Citrato de Magnesio Foodline",
+    "categoria": "polvos",
+    "imagen": "imagenes/productos/polvos/citrato-magnesio.webp",
+    "presentacion": "450 g · Mandarina",
+    "descripcion": "Mezcla en polvo con cloruro y citrato de magnesio, calcio y zinc.",
+    "visible": true,
+    "variantes": [
+      {
+        "id": "normal",
+        "nombre": "450 g · Mandarina",
+        "precio": null
+      }
+    ]
+  },
+  {
+    "id": "magnesio-potasio",
+    "nombre": "Magnesio + Potasio",
+    "categoria": "tabletas",
+    "imagen": "imagenes/productos/tabletas/magnesio-potasio.webp",
+    "presentacion": "60 tabletas · Menta",
+    "descripcion": "Alimento a base de coco fortificado con vitaminas y minerales.",
+    "visible": true,
+    "variantes": [
+      {
+        "id": "normal",
+        "nombre": "60 tabletas · Menta",
+        "precio": null
+      }
+    ]
+  },
+  {
+    "id": "omega-3",
+    "nombre": "Omega 3",
+    "categoria": "capsulas",
+    "imagen": "imagenes/productos/capsulas/omega-3.webp",
+    "presentacion": "Dos presentaciones",
+    "descripcion": "Cápsulas blandas.",
+    "visible": true,
+    "variantes": [
+      {
+        "id": "pequena",
+        "nombre": "Frasco pequeño (cantidad por confirmar)",
+        "precio": null
+      },
+      {
+        "id": "grande",
+        "nombre": "Frasco grande (cantidad por confirmar)",
+        "precio": null
+      }
+    ]
+  },
+  {
+    "id": "omega-3-gomitas",
+    "nombre": "Omega 3 en gomitas",
+    "categoria": "gomitas",
+    "imagen": "imagenes/productos/gomitas/omega-3-gomitas.webp",
+    "presentacion": "60 unidades · Frutos rojos",
+    "descripcion": "Gomas masticables con omega 3 y vitamina E.",
+    "visible": true,
+    "variantes": [
+      {
+        "id": "normal",
+        "nombre": "60 unidades · Frutos rojos",
+        "precio": null
+      }
+    ]
+  },
+  {
+    "id": "biotina-gomitas",
+    "nombre": "Biotina en gomitas",
+    "categoria": "gomitas",
+    "imagen": "imagenes/productos/gomitas/biotina-gomitas.webp",
+    "presentacion": "60 unidades · Frutos rojos",
+    "descripcion": "Gomas con biotina, vitamina E y colágeno hidrolizado.",
+    "visible": true,
+    "variantes": [
+      {
+        "id": "normal",
+        "nombre": "60 unidades · Frutos rojos",
+        "precio": null
+      }
+    ]
+  },
+  {
+    "id": "biotina-capsulas",
+    "nombre": "Biotina en cápsulas",
+    "categoria": "capsulas",
+    "imagen": "imagenes/productos/capsulas/biotina-capsulas.webp",
+    "presentacion": "Cápsulas blandas",
+    "descripcion": "Biotina, 900 mcg según la ficha.",
+    "visible": true,
+    "variantes": [
+      {
+        "id": "normal",
+        "nombre": "Cápsulas blandas",
+        "precio": null
+      }
+    ]
+  },
+  {
+    "id": "greenfit",
+    "nombre": "GreenFit",
+    "categoria": "polvos",
+    "imagen": "imagenes/productos/polvos/greenfit.webp",
+    "presentacion": "Dos presentaciones",
+    "descripcion": "Mezcla en polvo con té verde, berenjena, raíz de konjac y cromo.",
+    "visible": true,
+    "variantes": [
+      {
+        "id": "700g",
+        "nombre": "700 g · Durazno",
+        "precio": null
+      },
+      {
+        "id": "otra",
+        "nombre": "Otra presentación (por confirmar)",
+        "precio": null
+      }
+    ]
+  },
+  {
+    "id": "calostro-bovino",
+    "nombre": "Calostro Bovino",
+    "categoria": "capsulas",
+    "imagen": "imagenes/productos/capsulas/calostro-bovino.webp",
+    "presentacion": "Cápsulas blandas",
+    "descripcion": "Producto de origen lácteo.",
+    "visible": true,
+    "variantes": [
+      {
+        "id": "normal",
+        "nombre": "Cápsulas blandas",
+        "precio": null
+      }
+    ]
+  },
+  {
+    "id": "colageno",
+    "nombre": "Colágeno",
+    "categoria": "capsulas",
+    "imagen": "imagenes/productos/capsulas/colageno.webp",
+    "presentacion": "Dos presentaciones",
+    "descripcion": "Cápsulas blandas de colágeno.",
+    "visible": true,
+    "variantes": [
+      {
+        "id": "pequena",
+        "nombre": "Frasco pequeño (cantidad por confirmar)",
+        "precio": null
+      },
+      {
+        "id": "grande",
+        "nombre": "Frasco grande (cantidad por confirmar)",
+        "precio": null
+      }
+    ]
+  },
+  {
+    "id": "vitamina-e",
+    "nombre": "Vitamina E",
+    "categoria": "capsulas",
+    "imagen": "imagenes/productos/capsulas/vitamina-e.webp",
+    "presentacion": "Tres presentaciones",
+    "descripcion": "Cápsulas blandas con distintas formulaciones.",
+    "visible": true,
+    "variantes": [
+      {
+        "id": "selenio",
+        "nombre": "Con selenio",
+        "precio": null
+      },
+      {
+        "id": "germen",
+        "nombre": "Con aceite de germen de trigo",
+        "precio": null
+      },
+      {
+        "id": "otra",
+        "nombre": "Otra presentación (por confirmar)",
+        "precio": null
+      }
+    ]
+  },
+  {
+    "id": "gluc-zamine",
+    "nombre": "Gluc-Zamine",
+    "categoria": "polvos",
+    "imagen": "imagenes/productos/polvos/gluc-zamine.webp",
+    "presentacion": "450 g · Cookies and cream",
+    "descripcion": "Mezcla para malteada con FOS, cúrcuma, maca, agar-agar, cloruro de magnesio, vitamina D y calcio.",
+    "visible": true,
+    "variantes": [
+      {
+        "id": "normal",
+        "nombre": "450 g · Cookies and cream",
+        "precio": null
+      }
+    ]
+  },
+  {
+    "id": "vitamina-c-gomitas",
+    "nombre": "Vitamina C + Zinc",
+    "categoria": "gomitas",
+    "imagen": "imagenes/productos/gomitas/vitamina-c-gomitas.webp",
+    "presentacion": "60 unidades · Mandarina",
+    "descripcion": "Gomas masticables con vitamina C y zinc.",
+    "visible": true,
+    "variantes": [
+      {
+        "id": "normal",
+        "nombre": "60 unidades · Mandarina",
+        "precio": null
+      }
+    ]
+  },
+  {
+    "id": "proten-sure",
+    "nombre": "Proten-Sure",
+    "categoria": "polvos",
+    "imagen": "imagenes/productos/polvos/proten-sure.webp",
+    "presentacion": "Varias presentaciones",
+    "descripcion": "Alimento en polvo con vitaminas, minerales y proteínas.",
+    "visible": true,
+    "variantes": [
+      {
+        "id": "450g",
+        "nombre": "Bolsa de 450 g · Vainilla",
+        "precio": null
+      },
+      {
+        "id": "800g",
+        "nombre": "Tarro de 800 g · Vainilla",
+        "precio": null
+      },
+      {
+        "id": "700g",
+        "nombre": "Tarro de 700 g",
+        "precio": null
+      },
+      {
+        "id": "otra",
+        "nombre": "Otro tarro (por confirmar)",
+        "precio": null
+      }
+    ]
+  },
+  {
+    "id": "inositol",
+    "nombre": "Inositol Aptol",
+    "categoria": "polvos",
+    "imagen": "imagenes/productos/polvos/inositol.webp",
+    "presentacion": "450 g · Limón",
+    "descripcion": "Mezcla con inositol, biotina, ácido fólico y vitaminas del complejo B.",
+    "visible": true,
+    "variantes": [
+      {
+        "id": "normal",
+        "nombre": "450 g · Limón",
+        "precio": null
+      }
+    ]
+  },
+  {
+    "id": "calcio-d3",
+    "nombre": "Calcio + Vitamina D3",
+    "categoria": "capsulas",
+    "imagen": "imagenes/productos/capsulas/calcio-d3.webp",
+    "presentacion": "Cápsulas blandas",
+    "descripcion": "Calcio con vitamina D3.",
+    "visible": true,
+    "variantes": [
+      {
+        "id": "normal",
+        "nombre": "Cápsulas blandas",
+        "precio": null
+      }
+    ]
+  },
+  {
+    "id": "propoleo-gomitas",
+    "nombre": "Propóleo",
+    "categoria": "gomitas",
+    "imagen": "imagenes/productos/gomitas/propoleo-gomitas.webp",
+    "presentacion": "60 unidades · Naranja",
+    "descripcion": "Gomas masticables con propóleo, vitamina C y zinc.",
+    "visible": true,
+    "variantes": [
+      {
+        "id": "normal",
+        "nombre": "60 unidades · Naranja",
+        "precio": null
+      }
+    ]
+  },
+  {
+    "id": "chontaduro-gomitas",
+    "nombre": "Chontaduro",
+    "categoria": "gomitas",
+    "imagen": "imagenes/productos/gomitas/chontaduro-gomitas.webp",
+    "presentacion": "60 unidades · Frutos rojos",
+    "descripcion": "Gomas con chontaduro, borojó, guaraná y nueces de Brasil.",
+    "visible": true,
+    "variantes": [
+      {
+        "id": "normal",
+        "nombre": "60 unidades · Frutos rojos",
+        "precio": null
+      }
+    ]
+  },
+  {
+    "id": "multivitaminico-gomitas",
+    "nombre": "Multivitamínico infantil",
+    "categoria": "gomitas",
+    "imagen": "imagenes/productos/gomitas/multivitaminico-gomitas.webp",
+    "presentacion": "60 unidades · Mandarina",
+    "descripcion": "Gomas con vitaminas del grupo B, vitamina C y minerales.",
+    "visible": true,
+    "variantes": [
+      {
+        "id": "normal",
+        "nombre": "60 unidades · Mandarina",
+        "precio": null
+      }
+    ]
+  }
+]
