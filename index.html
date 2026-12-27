@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#203D30"><meta name="description" content="Catálogo Brota Vital: bienestar natural. Explora las presentaciones y consulta tu pedido.">
+<title>BROTA VITAL · Bienestar Natural</title>
+<link rel="icon" href="imagenes/logos/logo.webp"><link rel="stylesheet" href="css/style.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#catalogo">Ir al catálogo</a>
+<header class="header">
+  <div class="header-inner">
+    <a href="#inicio" class="brand" aria-label="Brota Vital, inicio"><img src="imagenes/logos/logo.webp" alt="BROTA VITAL · Bienestar Natural"></a>
+    <nav aria-label="Navegación principal"><a href="#inicio">Inicio</a><a href="#catalogo">Catálogo</a><a href="#gomitas">Gomitas</a></nav>
+    <button id="open-cart" class="cart-trigger" type="button" aria-haspopup="dialog"><span aria-hidden="true">🛒</span> <span>Mi pedido</span> <span id="cart-count" class="count">0</span></button>
+  </div>
+</header>
+<main id="inicio">
+  <section class="hero pagewidth" aria-label="Bienestar natural para todos los días">
+    <a id="hero-link" href="#catalogo" class="hero-image">
+      <picture><source media="(max-width:600px)" srcset="imagenes/banners/principal-celular.png"><img src="imagenes/banners/principal-computador.png" alt="Brota Vital. Bienestar natural para todos los días. Pide por WhatsApp." fetchpriority="high"></picture>
+    </a>
+  </section>
+  <section id="catalogo" class="catalog pagewidth">
+    <div class="section-title"><div><p class="eyebrow">NUESTRO CATÁLOGO</p><h1>Encuentra tu producto</h1></div><p>Explora las presentaciones y arma tu pedido.</p></div>
+    <div id="demo-note" class="notice" hidden>Demostración sin recepción de pedidos.</div>
+    <div id="catalog-notice" class="notice">Precios y disponibilidad sujetos a confirmación. Los valores provisionales son de muestra.</div>
+    <div class="toolbar">
+      <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Buscar por nombre o ingrediente" aria-label="Buscar productos"></label>
+      <label class="sort"><span>Ordenar</span><select id="sort"><option value="original">Orden del catálogo</option><option value="name">Nombre A–Z</option><option value="price-asc">Menor precio</option><option value="price-desc">Mayor precio</option></select></label>
+    </div>
+    <div class="tabs" id="filters" role="group" aria-label="Filtrar por categoría"></div>
+    <p id="results" class="results" aria-live="polite">Cargando catálogo…</p>
+    <div id="products" class="products"></div>
+    <div id="no-results" class="empty" hidden><h2>No encontramos productos</h2><p>Prueba otro término o vuelve a todas las categorías.</p><button id="reset" class="button secondary">Ver todos</button></div>
+    <div id="error" class="notice" hidden></div>
+    <noscript><p>Activa JavaScript para abrir el catálogo.</p></noscript>
+  </section>
+  <section id="gomitas" class="collection pagewidth">
+    <button class="collection-image" id="collection-zoom" type="button" aria-label="Ampliar imagen de la línea de gomitas"><img src="imagenes/banners/linea-gomitas.webp" loading="lazy" alt="Línea de gomitas de Brota Vital, siete variedades"></button>
+    <div class="collection-copy"><p class="eyebrow">SIETE VARIEDADES</p><h2>Descubre la línea de gomitas</h2><p>Conoce los sabores y presentaciones de nuestra colección.</p><button class="button" id="view-gummies">Ver todas las gomitas <span aria-hidden="true">→</span></button></div>
+  </section>
+</main>
+<footer><div class="footer-inner pagewidth"><a class="brand" href="#inicio"><img loading="lazy" src="imagenes/logos/logo.webp" alt="Brota Vital"></a><div><p>Bienestar natural para todos los días.</p><a id="footer-contact" href="#catalogo">Contacto</a> · <a href="paginas/legal.html">Información y pedidos</a></div><small>© <span id="year">2026</span> Brota Vital</small></div></footer>
+<button id="floating-contact" type="button" class="float-contact" aria-label="Consultar por WhatsApp" hidden><span aria-hidden="true">✆</span> WhatsApp</button>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<dialog id="cart" class="cart-dialog" aria-labelledby="cart-title">
+  <div class="drawer-head"><div><h2 id="cart-title">Mi pedido</h2><p>Revisa las presentaciones y cantidades.</p></div><button class="close" id="close-cart" aria-label="Cerrar pedido">×</button></div>
+  <div id="cart-items" class="cart-items"></div>
+  <div class="drawer-bottom"><div id="totals"></div><p class="small">Los precios pendientes, domicilio y disponibilidad se confirman por WhatsApp. No se realiza ningún pago en esta página.</p><a id="checkout" class="button checkout" target="_blank" rel="noopener noreferrer" aria-disabled="true">Consultar pedido por WhatsApp</a><button id="copy-order" class="button secondary" type="button">Copiar resumen</button><button id="clear-cart" class="text-button" type="button">Vaciar pedido</button></div>
+</dialog>
+<dialog id="zoom" class="zoom-dialog" aria-labelledby="zoom-title"><div class="zoom-head"><h2 id="zoom-title">Ficha de producto</h2><button id="close-zoom" class="close" aria-label="Cerrar ficha">×</button></div><img id="zoom-img" alt=""></dialog>
+</body></html>
