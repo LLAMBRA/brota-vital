@@ -12,39 +12,41 @@
         "id": "normal",
         "nombre": "450 g · Capuchino",
         "precio": 79900,
-        "precioProvisional": true
+        "precioProvisional": false
       }
     ]
   },
   {
-    "id": "resveratrol-polvo",
-    "nombre": "Resveratrol en polvo",
+    "id": "citrato-magnesio",
+    "nombre": "Citrato de Magnesio Foodline",
     "categoria": "polvos",
-    "imagen": "imagenes/productos/polvos/resveratrol-polvo.webp",
-    "presentacion": "450 g · Uva",
-    "descripcion": "Mezcla con colágeno hidrolizado, polvo de uva, elastina, vitaminas C y E y biotina.",
+    "imagen": "imagenes/productos/polvos/citrato-magnesioo.webp",
+    "presentacion": "450 g · Mandarina",
+    "descripcion": "Mezcla en polvo con cloruro y citrato de magnesio, calcio y zinc.",
     "visible": true,
     "variantes": [
       {
         "id": "normal",
-        "nombre": "450 g · Uva",
-        "precio": null
+        "nombre": "450 g · Mandarina",
+        "precio": 79900,
+        "precioProvisional": false
       }
     ]
   },
   {
-    "id": "resveratrol-gomitas",
-    "nombre": "Resveratrol en gomitas",
+    "id": "biotina-gomitas",
+    "nombre": "Biotina en gomitas",
     "categoria": "gomitas",
-    "imagen": "imagenes/productos/gomitas/resveratrol-gomitas.webp",
-    "presentacion": "60 unidades · Uva",
-    "descripcion": "Gomas masticables con colágeno hidrolizado, magnesio, omega 3 y biotina.",
+    "imagen": "imagenes/productos/gomitas/biotina-gomitass.webp",
+    "presentacion": "60 unidades · Frutos rojos",
+    "descripcion": "Gomas con biotina, vitamina E y colágeno hidrolizado.",
     "visible": true,
     "variantes": [
       {
         "id": "normal",
-        "nombre": "60 unidades · Uva",
-        "precio": null
+        "nombre": "60 unidades · Frutos rojos",
+        "precio": 69900,
+        "precioProvisional": false
       }
     ]
   },
@@ -60,39 +62,42 @@
       {
         "id": "normal",
         "nombre": "450 g · Uva",
-        "precio": null
+        "precio": 79900,
+        "precioProvisional": false
       }
     ]
   },
   {
-    "id": "citrato-magnesio",
-    "nombre": "Citrato de Magnesio Foodline",
+    "id": "resveratrol-polvo",
+    "nombre": "Resveratrol en polvo",
     "categoria": "polvos",
-    "imagen": "imagenes/productos/polvos/citrato-magnesio.webp",
-    "presentacion": "450 g · Mandarina",
-    "descripcion": "Mezcla en polvo con cloruro y citrato de magnesio, calcio y zinc.",
+    "imagen": "imagenes/productos/polvos/resveratrol-polvo.webp",
+    "presentacion": "450 g · Uva",
+    "descripcion": "Mezcla con colágeno hidrolizado, polvo de uva, elastina, vitaminas C y E y biotina.",
     "visible": true,
     "variantes": [
       {
         "id": "normal",
-        "nombre": "450 g · Mandarina",
-        "precio": null
+        "nombre": "450 g · Uva",
+        "precio": 79900,
+        "precioProvisional": false
       }
     ]
   },
   {
-    "id": "magnesio-potasio",
-    "nombre": "Magnesio + Potasio",
-    "categoria": "tabletas",
-    "imagen": "imagenes/productos/tabletas/magnesio-potasio.webp",
-    "presentacion": "60 tabletas · Menta",
-    "descripcion": "Alimento a base de coco fortificado con vitaminas y minerales.",
+    "id": "inositol",
+    "nombre": "Inositol Aptol",
+    "categoria": "polvos",
+    "imagen": "imagenes/productos/polvos/inositol.webp",
+    "presentacion": "450 g · Limón",
+    "descripcion": "Mezcla con inositol, biotina, ácido fólico y vitaminas del complejo B.",
     "visible": true,
     "variantes": [
       {
         "id": "normal",
-        "nombre": "60 tabletas · Menta",
-        "precio": null
+        "nombre": "450 g · Limón",
+        "precio": 79900,
+        "precioProvisional": false
       }
     ]
   },
@@ -106,14 +111,16 @@
     "visible": true,
     "variantes": [
       {
-        "id": "pequena",
-        "nombre": "Frasco pequeño (cantidad por confirmar)",
-        "precio": null
+        "id": "grande",
+        "nombre": "X 50 Cápsulas",
+        "precio": 48700,
+         "precioProvisional": false
       },
       {
-        "id": "grande",
-        "nombre": "Frasco grande (cantidad por confirmar)",
-        "precio": null
+        "id": "pequeña",
+        "nombre": "X 30 Cápsulas",
+        "precio": 25300,
+        "precioProvisional": false
       }
     ]
   },
@@ -129,23 +136,25 @@
       {
         "id": "normal",
         "nombre": "60 unidades · Frutos rojos",
-        "precio": null
+        "precio": 59900,
+        "precioProvisional": false
       }
     ]
   },
   {
-    "id": "biotina-gomitas",
-    "nombre": "Biotina en gomitas",
+    "id": "resveratrol-gomitas",
+    "nombre": "Resveratrol en gomitas",
     "categoria": "gomitas",
-    "imagen": "imagenes/productos/gomitas/biotina-gomitas.webp",
-    "presentacion": "60 unidades · Frutos rojos",
-    "descripcion": "Gomas con biotina, vitamina E y colágeno hidrolizado.",
+    "imagen": "imagenes/productos/gomitas/resveratrol-gomitas.webp",
+    "presentacion": "60 unidades · Uva",
+    "descripcion": "Gomas masticables con colágeno hidrolizado, magnesio, omega 3 y biotina.",
     "visible": true,
     "variantes": [
       {
         "id": "normal",
-        "nombre": "60 unidades · Frutos rojos",
-        "precio": null
+        "nombre": "60 unidades · Uva",
+        "precio": 59900,
+        "precioProvisional": false
       }
     ]
   },
@@ -161,7 +170,8 @@
       {
         "id": "normal",
         "nombre": "Cápsulas blandas",
-        "precio": null
+        "precio": 44700,
+        "precioProvisional": false
       }
     ]
   },
@@ -177,12 +187,14 @@
       {
         "id": "700g",
         "nombre": "700 g · Durazno",
-        "precio": null
+        "precio": 50300,
+        "precioProvisional": false
       },
       {
         "id": "otra",
-        "nombre": "Otra presentación (por confirmar)",
-        "precio": null
+        "nombre": "250 gr . Vainilla",
+        "precio": 25700,
+        "precioProvisional": false
       }
     ]
   },
@@ -192,13 +204,15 @@
     "categoria": "capsulas",
     "imagen": "imagenes/productos/capsulas/calostro-bovino.webp",
     "presentacion": "Cápsulas blandas",
+    "presentacion": "X 50 Cápsulas",
     "descripcion": "Producto de origen lácteo.",
     "visible": true,
     "variantes": [
       {
         "id": "normal",
-        "nombre": "Cápsulas blandas",
-        "precio": null
+        "nombre": "X 50 . Cápsulas blandas",
+        "precio": 44700,
+        "precioProvisional": false
       }
     ]
   },
@@ -213,13 +227,15 @@
     "variantes": [
       {
         "id": "pequena",
-        "nombre": "Frasco pequeño (cantidad por confirmar)",
-        "precio": null
+        "nombre": "COLAGENO . X 30 Cápsulas",
+        "precio": 25700,
+        "precioProvisional": false
       },
       {
         "id": "grande",
-        "nombre": "Frasco grande (cantidad por confirmar)",
-        "precio": null
+        "nombre": "COLAGENO . X 50 Cápsulas",
+        "precio": 44700,
+        "precioProvisional": false
       }
     ]
   },
@@ -234,13 +250,15 @@
     "variantes": [
       {
         "id": "selenio",
-        "nombre": "Con selenio",
-        "precio": null
+        "nombre": "50 Cápsulas Con 400 UI",
+        "precio": 44700,
+        "precioProvisional": false
       },
       {
         "id": "germen",
-        "nombre": "Con aceite de germen de trigo",
-        "precio": null
+        "nombre": "50 Cápsulas . con 1000 UI",
+        "precio": 59900,
+        "precioProvisional": false
       },
       {
         "id": "otra",
@@ -261,7 +279,8 @@
       {
         "id": "normal",
         "nombre": "450 g · Cookies and cream",
-        "precio": null
+        "precio": 44700,
+        "precioProvisional": false
       }
     ]
   },
@@ -277,7 +296,25 @@
       {
         "id": "normal",
         "nombre": "60 unidades · Mandarina",
-        "precio": null
+        "precio": 59900,
+        "precioProvisional": false
+      }
+    ]
+  },
+  {
+    "id": "vitamina-E-gomitas",
+    "nombre": "Vitamina E",
+    "categoria": "gomitas",
+    "imagen": "imagenes/productos/gomitas/Gomitas de colageno con vitamina E.webp",
+    "presentacion": "60 Gomitas Masticables · Sabor naranja",
+    "descripcion": "Gomitas de colágeno con Vitamina E.",
+    "visible": true,
+    "variantes": [
+      {
+        "id": "normal",
+        "nombre": "60 unidades · Mandarina",
+        "precio": 59900,
+        "precioProvisional": false
       }
     ]
   },
@@ -293,17 +330,20 @@
       {
         "id": "450g",
         "nombre": "Bolsa de 450 g · Vainilla",
-        "precio": null
+        "precio": 39900,
+        "precioProvisional": false
       },
       {
         "id": "800g",
         "nombre": "Tarro de 800 g · Vainilla",
-        "precio": null
+        "precio": 67900,
+        "precioProvisional": false
       },
       {
         "id": "700g",
         "nombre": "Tarro de 700 g",
-        "precio": null
+        "precio": 50300,
+        "precioProvisional": false
       },
       {
         "id": "otra",
@@ -313,18 +353,19 @@
     ]
   },
   {
-    "id": "inositol",
-    "nombre": "Inositol Aptol",
-    "categoria": "polvos",
-    "imagen": "imagenes/productos/polvos/inositol.webp",
-    "presentacion": "450 g · Limón",
-    "descripcion": "Mezcla con inositol, biotina, ácido fólico y vitaminas del complejo B.",
+    "id": "magnesio-potasio",
+    "nombre": "Magnesio + Potasio",
+    "categoria": "tabletas",
+    "imagen": "imagenes/productos/tabletas/magnesio-potasio.webp",
+    "presentacion": "60 tabletas, Mezcla de Citratos, Vitamina B6",
+    "descripcion": "Alimento a base de coco fortificado con vitaminas y minerales.",
     "visible": true,
     "variantes": [
       {
         "id": "normal",
-        "nombre": "450 g · Limón",
-        "precio": null
+        "nombre": "60 tabletas",
+        "precio": 44700,
+        "precioProvisional": false
       }
     ]
   },
@@ -333,14 +374,15 @@
     "nombre": "Calcio + Vitamina D3",
     "categoria": "capsulas",
     "imagen": "imagenes/productos/capsulas/calcio-d3.webp",
-    "presentacion": "Cápsulas blandas",
+    "presentacion": "X 50 Cápsulas blandas",
     "descripcion": "Calcio con vitamina D3.",
     "visible": true,
     "variantes": [
       {
         "id": "normal",
         "nombre": "Cápsulas blandas",
-        "precio": null
+        "precio": 44700,
+        "precioProvisional": false
       }
     ]
   },
@@ -356,7 +398,8 @@
       {
         "id": "normal",
         "nombre": "60 unidades · Naranja",
-        "precio": null
+        "precio": 59900,
+        "precioProvisional": false
       }
     ]
   },
@@ -372,7 +415,8 @@
       {
         "id": "normal",
         "nombre": "60 unidades · Frutos rojos",
-        "precio": null
+        "precio": 59900,
+        "precioProvisional": false
       }
     ]
   },
@@ -388,7 +432,8 @@
       {
         "id": "normal",
         "nombre": "60 unidades · Mandarina",
-        "precio": null
+        "precio": 59900,
+        "precioProvisional": false
       }
     ]
   }
