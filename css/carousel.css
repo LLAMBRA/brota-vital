@@ -1,0 +1,47 @@
+/* BROTA VITAL V2 · Carrusel de inicio, estilos independientes. */
+.hero-carousel-frame { position: relative; touch-action: pan-y pinch-zoom; }
+.hero-carousel-track {
+  display: flex;
+  width: 100%;
+  transform: translateX(0);
+  transition: transform 650ms cubic-bezier(.22,.61,.36,1);
+}
+.hero-carousel-slide { flex: 0 0 100%; min-width: 0; display: block; }
+.hero-carousel-slide img { display: block; width: 100%; aspect-ratio: 12/5; object-fit: contain; }
+.hero-carousel-arrow {
+  position: absolute; z-index: 1; top: 50%; transform: translateY(-50%);
+  width: 40px; height: 40px; padding: 0; display: grid; place-items: center;
+  border: 1px solid #eaddbd99; border-radius: 50%;
+  background: #203d30cc; color: #f3f0e7;
+  font-family: Arial, sans-serif; font-size: 30px; line-height: 1;
+  transition: background-color 150ms;
+}
+.hero-carousel-arrow:hover { background: #203d30; }
+.hero-carousel-prev { left: 12px; }
+.hero-carousel-next { right: 12px; }
+.hero-carousel-controls {
+  display: flex; align-items: center; justify-content: center; gap: 5px;
+  margin-top: 4px;
+}
+.hero-carousel-dot, .hero-carousel-pause {
+  border: 0; background: transparent; min-width: 28px; min-height: 36px;
+  display: grid; place-items: center; padding: 0;
+}
+.hero-carousel-dot::before {
+  content: ""; width: 9px; height: 9px; border-radius: 50%; background: #a7aa9e;
+  transition: width 150ms, background-color 150ms;
+}
+.hero-carousel-dot[aria-current="true"]::before {
+  width: 22px; border-radius: 999px; background: var(--gold, #b69a68);
+}
+.hero-carousel-pause { font-weight: bold; font-size: 16px; color: var(--forest, #203d30); }
+.hero-carousel-pause span { line-height: 1; }
+@media (max-width: 600px) {
+  .hero-carousel-slide img { aspect-ratio: 4/5; }
+  .hero-carousel-arrow { width: 34px; height: 34px; font-size: 26px; }
+  .hero-carousel-prev { left: 7px; }
+  .hero-carousel-next { right: 7px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-carousel-track, .hero-carousel-dot::before { transition: none; }
+}
